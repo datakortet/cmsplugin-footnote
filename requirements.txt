@@ -1,4 +1,4 @@
-Django==5.2.19
+Django==5.2.20
 django-classy-tags==4.1.0
 django-cms==5.0.13
 django-fsm==2.8.2
@@ -7,3 +7,4 @@ django-treebeard==4.8.0
 djangocms-text==1.0.2
 djangocms-versioning==2.4.0
 pytest-django==4.14.0
+
